@@ -8,10 +8,10 @@
     "measure_power",
     "measure_temperature",
     "target_temperature",
+    "onoff",
     "intex_spa_filter",
     "intex_spa_heater",
-    "intex_spa_bubbles",
-    "intex_spa_power"
+    "intex_spa_bubbles"
   ],
   "capabilitiesOptions": {
     "target_temperature": {
